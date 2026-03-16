@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<odoo>
+    <menuitem id="estate_menu_root" name="Real Estate"/>
+    <menuitem id="estate_first_level_menu" name="Properties" parent="estate_menu_root"/>
+    <menuitem id="estate_property_menu_action" name="All Properties" parent="estate_first_level_menu" action="estate_property_action"/>
+
+    <menuitem id="estate_settings_menu"
+              name="settings"
+              parent="estate_menu_root"/>
+       <menuitem id="estate_property_type_menu_action"
+              name="Property Types"
+              parent="estate_settings_menu"
+              action="estate_property_type_action"/>
+    <menuitem id="state_property_tag_menu_action"
+              name="tags"
+              parent="estate_settings_menu"
+              action="estate_property_tag_action"/>
+
+    <menuitem
+    id="estate_property_report_menu"
+    name="Reports"
+    parent="estate_menu_root"
+    sequence="50"/>
+
+<menuitem
+    id="estate_property_sold_report_menu"
+    name="Sold Properties"
+    parent="estate_property_report_menu"
+    action="estate_property_sold_report_action"
+    sequence="1"/>
+
+
+</odoo>
